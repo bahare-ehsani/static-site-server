@@ -1,0 +1,16 @@
+# Temporary files
+*.tmp
+*.log
+
+# Backup files
+*~
+
+# Local environment files
+.env
+.env.*
+
+# SSH private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
